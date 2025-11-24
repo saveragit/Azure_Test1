@@ -1,0 +1,43 @@
+{
+	"name": "tablelist",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "SqlServer1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": [
+			{
+				"name": "FIPS_Code",
+				"type": "int",
+				"precision": 10
+			},
+			{
+				"name": "Institution_Name",
+				"type": "varchar"
+			},
+			{
+				"name": "Street_Address",
+				"type": "varchar"
+			},
+			{
+				"name": "City",
+				"type": "varchar"
+			},
+			{
+				"name": "Country",
+				"type": "varchar"
+			},
+			{
+				"name": "Location",
+				"type": "varchar"
+			}
+		],
+		"typeProperties": {
+			"schema": "dbo",
+			"table": "ATM_Location_data"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

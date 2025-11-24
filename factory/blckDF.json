@@ -1,0 +1,9 @@
+{
+	"name": "blckDF",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "e9db214d-0699-4d31-af1a-02c98d42ffb1",
+		"tenantId": "505aab7d-e16d-432a-84a9-0a3d35effcbd"
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"name": "SqlServer1",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "LAPTOP-UF98VKPK",
+			"database": "Practise",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "Windows",
+			"userName": "laptop-uf98vkpk\\saver",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI2YjZlMmQwNy1iNmUyLTQxYjctOGQyOS1jNTk3YzFjZGNkNzYiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "SelfhostintegrationRuntime1",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
